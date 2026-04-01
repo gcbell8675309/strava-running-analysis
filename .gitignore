@@ -1,0 +1,27 @@
+# Strava raw export — large and contains personal data
+export_3270951/
+data/raw/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment / secrets
+.env
+*.env
+
+# macOS
+.DS_Store
+
+# Tableau packaged workbooks with embedded data (can be large)
+# Commit .twb (XML) instead if possible
+*.twbx
+
+# MCP config with credentials
+.mcp.json
