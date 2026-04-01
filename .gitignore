@@ -1,0 +1,26 @@
+# Strava export — only activities.csv is tracked; everything else stays local
+export_3270951 copy/activities/
+export_3270951 copy/routes/
+export_3270951 copy/media/
+export_3270951 copy/messaging.json
+
+# Exclude all CSVs in the export directory except activities.csv
+export_3270951 copy/*.csv
+!export_3270951 copy/activities.csv
+
+# Profile photo
+export_3270951 copy/profile.jpg
+
+# Claude Code project files
+.claude/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Jupyter
+.jupyter/
